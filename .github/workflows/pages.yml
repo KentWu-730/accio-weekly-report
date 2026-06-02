@@ -34,6 +34,11 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Install dependencies
+        run: |
+          python3 -m pip install --upgrade pip
+          python3 -m pip install qrcode[pil]
+
       - name: Build site
         run: |
           python3 build_github_pages_site.py
